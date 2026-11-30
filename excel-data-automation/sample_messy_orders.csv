@@ -1,0 +1,50 @@
+Order ID,Order Date,Customer,Email,Product,Category,Qty,Unit Price,Status
+1018,2026/01/18,James Wilson,james.w@outlook.com,Bluetooth Speaker,Electronics,1,$49.50,Pending
+1011,2026-02-17,john smith,John.Smith@Gmail.com,Desk Lamp,Home and Kitchen,5,$41.75,Completed
+1003,"Jan 23, 2026",  LI WEI ,li.wei@qq.com,Water Bottle 1L,Sports,2,$15.25,Completed
+1021,2026/01/30,maria garcia,MARIA.Garcia@outlook.com,Ceramic Mug Set,Home & Kitchen,2,$32.00,Pending
+1011,2026-02-17,john smith,John.Smith@Gmail.com,Desk Lamp,Home and Kitchen,5,$41.75,Completed
+1002,"Jan 8, 2026",john smith,John.Smith@Gmail.com,Gel Pens (12-pack),office ,3,8.49,Completed
+1006,27-Mar-2026,  MARIA GARCIA ,MARIA.Garcia@outlook.com,Yoga Mat,SPORTS ,2,28.99,Completed
+1020,"Jan 14, 2026",emma brown,,Bluetooth Speaker,Electronics,,49.5,Completed
+1023,"Jan 2, 2026",  JAMES WILSON ,james.w@outlook.com,Laptop Stand,electronics ,,$59.99,Completed
+1026,3-Jan-2026,  David Lee ,david.lee@gmail.com,Gel Pens (12-pack),Office,3,$8.49,Completed
+1039,2026-03-24,emma brown,Emma.Brown@Gmail.com,Bluetooth Speaker,ELECTRONICS,2,49.5,Completed
+1017,2026-01-01,john smith,John.Smith@Gmail.com,USB-C Cable,Electronics,1,$9.99,Pending
+1007,2026/03/24,  maria garcia ,MARIA.Garcia@outlook.com,Ceramic Mug Set,home & kitchen,2,32.0,Completed
+1042,"Jan 5, 2026",  ALICE WONG ,alice.wong@yahoo.com,Wireless Mouse, Electronics,,$24.99,Completed
+1038,2026/03/29,emma brown,Emma.Brown@Gmail.com,Desk Lamp,home & kitchen,5,41.75,Pending
+1028,29-Jan-2026,maria garcia,MARIA.Garcia@outlook.com,USB-C Cable,electronics ,2,9.99,Cancelled
+1008,27-Jan-2026,  LI WEI ,li.wei@qq.com,Wireless Mouse,,2,24.99,Pending
+1034,"Jan 7, 2026",  LI WEI ,li.wei@qq.com,Notebook A5 (3-pack),office ,2,12.99,Completed
+1024,2026-02-04,David Lee,david.lee@gmail.com,Laptop Stand,ELECTRONICS,3,$59.99,Completed
+1044,"Jan 27, 2026",  James Wilson ,,Desk Lamp,Home and Kitchen,5,$41.75,Cancelled
+1012,6-Feb-2026,john smith,John.Smith@Gmail.com,Notebook A5 (3-pack),OFFICE,5,12.99,Completed
+1033,"Jan 6, 2026",  sophia miller ,sophia.m@gmail.com,Yoga Mat,Sports,5,$28.99,Pending
+1016,2026/03/21,  James Wilson ,james.w@outlook.com,Yoga Mat,sports,,28.99,Cancelled
+1013,17-Mar-2026,David Lee,david.lee@gmail.com,Laptop Stand,Electronics,1,59.99,Completed
+1031,2026-03-18,sophia miller,sophia.m@gmail.com,Bluetooth Speaker,Electronics,1,$49.50,Completed
+1037,"Jan 23, 2026",john smith,,Water Bottle 1L,SPORTS ,3,15.25,Completed
+1001,"Mar 4, 2026",  emma brown ,,Wireless Mouse,Electronics,1,$24.99,Completed
+1023,"Jan 2, 2026",  James Wilson ,james.w@outlook.com,Laptop Stand,electronics ,,$59.99,Completed
+1019,2026/02/28,ALICE WONG,alice.wong@yahoo.com,Wireless Mouse,Electronics,1,$24.99,Pending
+1032,"Mar 4, 2026",sophia miller,sophia.m@gmail.com,Yoga Mat,Sports,3,28.99,Pending
+1029,2026/02/09,ALICE WONG,,Wireless Mouse,ELECTRONICS,5,24.99,Completed
+1004,2026-03-09,James Wilson,james.w@outlook.com,Wireless Mouse,ELECTRONICS,3,24.99,Completed
+1036,4-Jan-2026,sophia miller,sophia.m@gmail.com,Laptop Stand,Electronics,2,59.99,Completed
+1043,2026/02/05,LI WEI,li.wei@qq.com,Notebook A5 (3-pack),Office,2,12.99,Completed
+1004,2026-03-09,James Wilson,james.w@outlook.com,Wireless Mouse,ELECTRONICS,3,24.99,Completed
+1040,16-Mar-2026,  ALICE WONG ,alice.wong@yahoo.com,Bluetooth Speaker,electronics ,2,$49.50,Completed
+1030,2026-01-24,  sophia miller ,sophia.m@gmail.com,Notebook A5 (3-pack),OFFICE,3,12.99,Completed
+1035,21-Feb-2026,sophia miller,,Gel Pens (12-pack),office ,5,8.49,Completed
+1022,2026/02/26,  emma brown ,Emma.Brown@Gmail.com,Notebook A5 (3-pack),Office,2,12.99,Completed
+1041,2026-01-01,David Lee,david.lee@gmail.com,Wireless Mouse,electronics ,2,$24.99,Pending
+1027,2026-02-27,emma brown,Emma.Brown@Gmail.com,Gel Pens (12-pack),OFFICE,3,8.49,Completed
+1005,"Mar 7, 2026",john smith,John.Smith@Gmail.com,USB-C Cable,electronics ,5,$9.99,Pending
+1014,"Feb 27, 2026",David Lee,david.lee@gmail.com,Desk Lamp,Home & Kitchen,1,,Cancelled
+1018,2026/01/18,James Wilson,james.w@outlook.com,Bluetooth Speaker,Electronics,1,$49.50,Pending
+1025,9-Jan-2026,maria garcia,MARIA.Garcia@outlook.com,Water Bottle 1L,Sports,,15.25,Cancelled
+1015,2026/01/05,maria garcia,MARIA.Garcia@outlook.com,Notebook A5 (3-pack),OFFICE,2,12.99,Pending
+1010,"Mar 16, 2026",john smith,John.Smith@Gmail.com,USB-C Cable, Electronics,1,$9.99,Cancelled
+1009,9-Jan-2026,David Lee,david.lee@gmail.com,Bluetooth Speaker, Electronics,5,49.5,Completed
+1006,27-Mar-2026,  maria garcia ,MARIA.Garcia@outlook.com,Yoga Mat,SPORTS ,2,28.99,Completed
