@@ -9,7 +9,7 @@ Everything here is runnable or inspectable as-is — the sample inputs and the
 verified sample outputs are included side by side, so you can check the
 before/after yourself before ordering.
 
-**Try it in your browser:** the [free online CSV cleaner](http://mindstudio.top/csv-cleaner/) runs the same cleaning right in your browser — no upload, no sign-up — and downloads the result as CSV **or Excel (.xlsx)**.
+**Free template pack:** grab the [free Excel & PPT template pack](https://chenwinny.gumroad.com/l/free-excel-ppt-template-pack) — ready-made templates from the same workflow, free on Gumroad (email signup, no payment).
 
 **Author:** chenwinny
 
@@ -61,9 +61,7 @@ sheets) and `cleaned_orders.csv` — 5 duplicate/invalid rows removed,
 See [`excel-data-automation/README.md`](./excel-data-automation/README.md)
 for full details.
 
-Prefer no install? The same cleaning runs free in your browser at
-<http://mindstudio.top/csv-cleaner/> — drop or paste a CSV, clean it, and
-download the result as CSV or Excel (.xlsx).
+Prefer no install? Grab the [free Excel & PPT template pack](https://chenwinny.gumroad.com/l/free-excel-ppt-template-pack) on Gumroad — ready-made templates from the same workflow, free with email signup.
 
 ## 2. Web Scraping Template — `web-scraping-template/`
 
