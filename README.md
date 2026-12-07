@@ -38,7 +38,8 @@ pip install -r requirements.txt
 **What it does:** `clean_data.py` (pandas + openpyxl) takes a messy orders
 spreadsheet and produces a clean, analysis-ready workbook. It removes exact
 duplicate rows and duplicate Order IDs, normalizes mixed date formats to ISO
-`YYYY-MM-DD`, trims whitespace, title-cases customer names, lower-cases
+`YYYY-MM-DD` (including European dotted dates like `27.03.2026`, read
+day-first), trims whitespace, title-cases customer names, lower-cases
 emails, standardizes category labels, parses prices like `$1,299.00` into
 real numbers, repairs safe gaps (missing quantity, price or category), and
 adds a `Total` column plus a **Summary** sheet with revenue by category and

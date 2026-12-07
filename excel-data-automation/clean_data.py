@@ -55,9 +55,39 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     df = df.drop_duplicates()
     df = df.drop_duplicates(subset=["Order ID"], keep="first")
 
-    # 3) Normalize dates from mixed formats to ISO (YYYY-MM-DD)
-    df["Order Date"] = pd.to_datetime(df["Order Date"], format="mixed",
-                                      dayfirst=False, errors="coerce")
+    # 3) Normalize dates from mixed formats to ISO (YYYY-MM-DD).
+    #    Dotted dates are read day-first (European style: 27.03.2026 ->
+    #    2026-03-27), matching the free online CSV cleaner; pandas on its
+    #    own would read 03.04.2026 month-first (2026-03-04). Anything that
+    #    is not a dotted date falls through to pandas' mixed parser.
+    def _dotted_date(value):
+        if not isinstance(value, str):
+            return None
+        s = value.strip()
+        m = re.match(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})$", s)
+        if m:
+            d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            if 1 <= d <= 31 and 1 <= mo <= 12:
+                try:
+                    return pd.Timestamp(year=y, month=mo, day=d)
+                except ValueError:
+                    pass
+            return pd.NaT
+        m = re.match(r"^(\d{4})\.(\d{1,2})\.(\d{1,2})$", s)
+        if m:
+            y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            if 1 <= mo <= 12 and 1 <= d <= 31:
+                try:
+                    return pd.Timestamp(year=y, month=mo, day=d)
+                except ValueError:
+                    pass
+            return pd.NaT
+        return None
+
+    dotted = df["Order Date"].apply(_dotted_date)
+    parsed = pd.to_datetime(df["Order Date"].where(dotted.isna()),
+                            format="mixed", dayfirst=False, errors="coerce")
+    df["Order Date"] = pd.to_datetime(dotted.fillna(parsed))
     df = df.dropna(subset=["Order Date"])
     df["Order Date"] = df["Order Date"].dt.strftime("%Y-%m-%d")
 
