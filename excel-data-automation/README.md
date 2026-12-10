@@ -11,6 +11,7 @@ analysis-ready workbook:
 - Removes exact duplicate rows and duplicate Order IDs
 - Normalizes mixed date formats (`Jan 5, 2026`, `5-Jan-2026`, `2026/01/05`, `27.03.2026`, …) to ISO `YYYY-MM-DD` — dotted dates are read day-first (European style)
 - Trims stray whitespace, title-cases customer names, lower-cases emails
+- Splits full names into First Name / Last Name columns (middle names stay with the first name, e.g. `Mary Jane Watson` → `Mary Jane` / `Watson`)
 - Standardizes category labels (`electronics`, `ELECTRONICS`, `Home and Kitchen` → one clean label each)
 - Parses prices like `$1,299.00` into real numbers
 - Repairs safe gaps (missing quantity → 1, missing price → that product's median price, missing category → the product's known category)

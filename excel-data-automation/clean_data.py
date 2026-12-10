@@ -4,8 +4,8 @@ clean_data.py — Excel / CSV data-cleaning automation (pandas + openpyxl)
 
 Takes a messy sales-orders spreadsheet and produces:
   * a cleaned, standardized table (deduplicated, dates normalized to ISO,
-    names title-cased, categories standardized, prices parsed to numbers,
-    missing values repaired where a safe rule exists)
+    names title-cased and split into first/last name, categories standardized,
+    prices parsed to numbers, missing values repaired where a safe rule exists)
   * a Summary sheet: revenue by category and by month (Completed orders)
   * a cleaned CSV copy
 
@@ -95,6 +95,17 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     df["Customer"] = df["Customer"].astype(str).str.title()
     df["Email"] = df["Email"].fillna("").astype(str).str.lower()
 
+    # 4b) Split full names into First / Last name (last space wins, so
+    #     middle names stay with the first name; a single word keeps an
+    #     empty last name). Mirrors the free online CSV cleaner.
+    def _split_name(value):
+        parts = str(value).strip().rsplit(" ", 1)
+        return (parts[0], parts[1]) if len(parts) == 2 else (parts[0], "")
+    split = df["Customer"].apply(_split_name)
+    df["First Name"] = [p[0] for p in split]
+    df["Last Name"] = [p[1] for p in split]
+    df = df.drop(columns=["Customer"])
+
     # 5) Standardize categories (casing + known label variants)
     df["Category"] = (df["Category"].fillna("").astype(str).str.strip().str.title()
                       .replace({k.title(): v for k, v in CATEGORY_FIXES.items()}))
@@ -117,8 +128,8 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     # 7) Derived total + tidy ordering
     df["Total"] = (df["Qty"] * df["Unit Price"]).round(2)
     df = df.sort_values(["Order Date", "Order ID"]).reset_index(drop=True)
-    return df[["Order ID", "Order Date", "Customer", "Email", "Product",
-               "Category", "Qty", "Unit Price", "Total", "Status"]]
+    return df[["Order ID", "Order Date", "First Name", "Last Name", "Email",
+               "Product", "Category", "Qty", "Unit Price", "Total", "Status"]]
 
 
 def summarize(df: pd.DataFrame) -> dict:
@@ -148,10 +159,10 @@ def write_workbook(df: pd.DataFrame, summary: dict, out_path: Path) -> None:
             cell.font = header_font
             cell.alignment = Alignment(horizontal="center")
         ws.freeze_panes = "A2"
-        widths = [10, 12, 18, 26, 22, 16, 6, 12, 12, 11]
+        widths = [10, 12, 12, 12, 26, 22, 16, 6, 12, 12, 11]
         for i, w in enumerate(widths, start=1):
             ws.column_dimensions[get_column_letter(i)].width = w
-        for row in ws.iter_rows(min_row=2, min_col=8, max_col=9):
+        for row in ws.iter_rows(min_row=2, min_col=9, max_col=10):
             for cell in row:
                 cell.number_format = '"$"#,##0.00'
 
