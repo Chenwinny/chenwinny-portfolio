@@ -1,0 +1,17 @@
+ Order ID ,Customer Name,OrderDate,Product Category,Unit Price ($),Total Amount,Region
+ORD-1001,  Acme Supply  ,01/15/2025,Hardware,$250.00,"$1,250.00", West
+ORD-1002,Blue Ridge Co,2025/01/18,Software, € 49.99 ,€149.97,East
+ORD-1001,  Acme Supply  ,01/15/2025,Hardware,$250.00,"$1,250.00", West
+,,,,,,
+ORD-1003, Harbor Tech ,"Jan 22, 2025",Hardware,"1,499.00","1,499.00",North
+ORD-1004,Summit Goods,2025-02-03,Accessories,$ 19.50,$97.50,  South  
+ORD-1005,Pinecrest Lab,02-14-2025,Software,USD 300.00,USD 600.00,West
+  ,   ,   ,   ,   ,   ,  
+ORD-1006,Clearwater Inc,25/02/2025,Services,£89.50,£268.50,East
+ORD-1007,Metro Retail,3 March 2025,Hardware,($120.00),($120.00),North
+ORD-1008,  Riverbend Co,03/09/25,Accessories,$14.99,$149.90,South
+ORD-1004,Summit Goods,2025-02-03,Accessories,$ 19.50,$97.50,  South  
+ORD-1009,Oakfield Ltd,03/19/2025,Software,$199.00,"$1,194.00",West
+ORD-1010,Valley Parts,2025.03.24,Hardware,$75.50,"$2,265.00",East
+ORD-1011,Beacon Media,"April 2, 2025",Services,"$1,050.00","$1,050.00",North
+ORD-1012,Cedar Works,04-08-2025,Accessories,$29.00,$290.00,South
