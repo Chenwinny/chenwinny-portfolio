@@ -1,7 +1,9 @@
 # chenwinny — Showcase Tools & Samples
 
-Hi, I'm **chenwinny**, a freelance developer and designer offering data, web
-and presentation services on Fiverr. This repository collects small, real,
+Hi, I'm **chenwinny** (Chen Zhiwei), an industrial engineering student and
+freelance developer building data-automation tools and AI-assisted workflows.
+I offer Excel/data automation, web scraping and blog deployment on Fiverr,
+and publish the small tools behind that work here as open source. This repository collects small, real,
 working samples of what I deliver: a Python data-cleaning script, a web
 scraper, a blog deployment checklist, and a pitch-deck design sample.
 
@@ -11,7 +13,7 @@ before/after yourself before ordering.
 
 **Free template pack:** grab the [free Excel & PPT template pack](https://chenwinny.gumroad.com/l/free-excel-ppt-template-pack) — ready-made templates from the same workflow, free on Gumroad (email signup, no payment).
 
-**Author:** chenwinny
+**Author:** chenwinny · [mindstudio.is-a.dev](https://mindstudio.is-a.dev) · [Fiverr](https://www.fiverr.com/zwinchen) · [X @chenwinnygo](https://x.com/chenwinnygo)
 
 ---
 
@@ -19,6 +21,8 @@ before/after yourself before ordering.
 
 | Folder | What it is |
 |---|---|
+| [`csv-cleaner-ai/`](./csv-cleaner-ai/) | Zero-dependency CSV cleaning CLI, optional xAI Grok API dataset explanations (12 tests) |
+| [`grok-page-brief/`](./grok-page-brief/) | Web page to structured brief CLI, offline extractive summary + optional Grok API mode (17 tests) |
 | [`excel-data-automation/`](./excel-data-automation/) | Python script that cleans a messy Excel/CSV orders file |
 | [`web-scraping-template/`](./web-scraping-template/) | Python scraper that turns a public catalogue into clean CSV/Excel |
 | [`blog-deployment-checklist/`](./blog-deployment-checklist/) | VPS blog deployment checklist + server-readiness check script |

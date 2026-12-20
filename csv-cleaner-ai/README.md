@@ -2,7 +2,6 @@
 
 A small, zero-dependency Python CLI tool that cleans messy CSV files offline and can optionally explain the dataset and cleaning report using the xAI Grok API.
 
-![csv-cleaner-ai cleaning report](https://mindstudio.is-a.dev/assets/csv-cleaner-ai-demo.png)
 
 ## What It Does
 

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How Cedarbrook Replaced Legacy Water Meters With Open LoRaWAN Sensors</title>
+    <style>
+      body { font-family: Georgia, serif; max-width: 720px; margin: 2rem auto; line-height: 1.6; }
+      nav, footer { color: #555; font-size: 0.9rem; }
+      .meta { color: #666; }
+    </style>
+    <script>
+      window.__analytics = { enabled: false, note: "ignore script text during extraction" };
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/">Home</a> |
+        <a href="/civic-tech">Civic Tech</a> |
+        <a href="/datasets">Open Datasets</a> |
+        <a href="/subscribe">Subscribe</a>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <h1>How Cedarbrook Replaced Legacy Water Meters With Open LoRaWAN Sensors</h1>
+        <p class="meta">By Civic Infrastructure Desk &middot; October 14, 2026</p>
+
+        <p>
+          In spring 2025, the municipal utility in Cedarbrook began replacing 4,200 aging
+          mechanical water meters with battery-powered LoRaWAN sensors. Instead of renewing
+          a proprietary radio contract, the city published its sensor payload format under an
+          open specification and operated three rooftop gateways across downtown buildings.
+        </p>
+
+        <p>
+          The primary goal was faster leak detection. Previously, technicians read meters
+          only once per quarter, meaning a cracked service line beneath a vacant building
+          could waste thousands of liters before appearing on a bill. With hourly telemetry
+          routed to the city's PostgreSQL database, abnormal overnight flow now triggers an
+          automated review within twenty-four hours.
+        </p>
+
+        <h2>Field Results and Maintenance Tradeoffs</h2>
+        <p>
+          During the first twelve months of operation, Cedarbrook Water Works identified
+          sixty-three persistent leaks across residential blocks and municipal parks. Early
+          repairs reduced unaccounted water volume by roughly fourteen percent compared with
+          the prior fiscal year, while keeping gateway maintenance inside the existing
+          public works budget.
+        </p>
+
+        <blockquote>
+          "Open telemetry did not eliminate field work, but it stopped our crews from
+          searching blind for underground leaks," said Marta Alvarez, lead operations
+          engineer for Cedarbrook Water Works.
+        </blockquote>
+
+        <p>
+          The rollout also surfaced practical challenges. Concrete basements attenuated
+          radio signals in two historic districts, requiring external antenna kits on
+          eighteen meters. Engineers additionally documented firmware update delays when
+          batteries dipped below three degrees Celsius during January cold snaps.
+        </p>
+
+        <h2>Lessons for Smaller Municipalities</h2>
+        <p>
+          City staff recommend that smaller municipalities pilot sensors in one pressure
+          zone before scaling procurement. Separating radio hardware from analytics software
+          allowed Cedarbrook to inspect raw readings directly, export anonymized district
+          totals for public reporting, and avoid vendor lock-in for future upgrades.
+        </p>
+      </article>
+    </main>
+
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li>Quarterly budget archive</li>
+        <li>Stormwater sensor pilot notes</li>
+      </ul>
+    </aside>
+
+    <footer>
+      <p>Copyright 2026 Civic Infrastructure Journal. All rights reserved. Cookies &middot; Terms</p>
+    </footer>
+  </body>
+</html>
